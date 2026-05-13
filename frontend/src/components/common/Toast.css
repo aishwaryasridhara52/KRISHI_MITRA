@@ -1,0 +1,28 @@
+.toast-message {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: white;
+    color: var(--gray-800);
+    padding: 12px 24px;
+    border-radius: 30px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-left: 4px solid var(--accent);
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+    font-size: 0.9rem;
+}
+
+.toast-message.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.toast-message i {
+    color: var(--accent);
+}

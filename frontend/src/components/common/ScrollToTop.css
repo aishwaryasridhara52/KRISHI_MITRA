@@ -1,0 +1,190 @@
+/* HEADER */
+.public-header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    height: 56px;
+    /* 🔥 fixed compact height */
+}
+
+/* CONTAINER */
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    height: 56px;
+    /* 🔥 match header */
+    padding: 0 16px;
+    /* 🔥 no vertical padding */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.logo img {
+    width: 26px;
+    /* 🔥 smaller */
+    height: 26px;
+}
+
+.logo span {
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    line-height: 1;
+}
+
+/* NAVIGATION */
+.nav-menu {
+    display: flex;
+    gap: 20px;
+    /* 🔥 tighter spacing */
+    align-items: center;
+}
+
+/* NAV LINKS */
+.nav-menu a {
+    position: relative;
+    text-decoration: none;
+    color: #e0e0e0;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 2px 0;
+    /* 🔥 reduced */
+    line-height: 1;
+    /* 🔥 removes extra height */
+    transition: color 0.3s ease;
+}
+
+/* HOVER COLOR */
+.nav-menu a:hover {
+    color: #f4b942;
+}
+
+/* UNDERLINE ANIMATION */
+.nav-menu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 0%;
+    height: 2px;
+    background-color: #f4b942;
+    transition: width 0.3s ease;
+}
+
+.nav-menu a:hover::after {
+    width: 100%;
+}
+
+/* ACTIVE LINK */
+.nav-menu a.active {
+    color: #f4b942;
+}
+
+.nav-menu a.active::after {
+    width: 100%;
+}
+
+/* BUTTONS */
+.auth-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+/* LOGIN */
+.btn-login {
+    background: transparent;
+    border: 1px solid #ffffff80;
+    color: white;
+    padding: 4px 12px;
+    /* 🔥 smaller */
+    border-radius: 18px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* REGISTER */
+.btn-register {
+    background: #f4b942;
+    border: none;
+    color: black;
+    padding: 4px 14px;
+    /* 🔥 smaller */
+    border-radius: 18px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-register:hover {
+    transform: scale(1.05);
+}
+
+/* MOBILE MENU BUTTON */
+.mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* MOBILE MENU */
+.mobile-menu {
+    background: #1f5c3a;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.mobile-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+/* MOBILE AUTH */
+.mobile-auth {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.mobile-auth button {
+    padding: 6px;
+    border-radius: 18px;
+    border: none;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .nav-menu {
+        display: none;
+    }
+
+    .auth-buttons {
+        display: none;
+    }
+
+    .mobile-menu-btn {
+        display: block;
+    }
+}

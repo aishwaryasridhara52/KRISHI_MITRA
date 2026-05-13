@@ -1,0 +1,900 @@
+/* Financial Services Page Styles */
+.financial-page {
+    background-color: #fcf9f2;
+    min-height: 100vh;
+    margin-top: 50px;
+}
+
+:root {
+    --pine: #1f3b2c;
+    --moss: #2f5e3a;
+    --sage: #5f7e5a;
+    --seafoam: #d4e6d4;
+    --walnut: #3a2c1b;
+    --pecan: #7a5a3a;
+    --almond: #b5956a;
+    --wheat: #f2e0c9;
+    --honey: #e5a636;
+    --amber: #c47e2a;
+    --cream: #fcf9f2;
+    --white: #ffffff;
+    --offwhite: #fefcf7;
+    --gray-light: #f0ebe2;
+    --gray: #bcb09b;
+    --success: #2f5e3a;
+    --success-light: #e1f0e1;
+    --danger: #b84a4a;
+    --danger-light: #fee9e9;
+    --warning: #e5a636;
+    --warning-light: #fef3d9;
+    --info: #2f5e3a;
+    --info-light: #e1f0e1;
+}
+
+.container {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Page Header */
+.page-header {
+    background: linear-gradient(145deg, var(--wheat), var(--cream));
+    padding: 40px 0 30px;
+    border-bottom: 1px solid var(--gray-light);
+}
+
+.page-header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.page-header h1 {
+    font-size: 2rem;
+    color: var(--pine);
+    font-family: 'Merriweather', serif;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.page-header h1 i {
+    color: var(--honey);
+}
+
+.page-header p {
+    color: var(--pecan);
+    font-size: 1rem;
+    max-width: 600px;
+}
+
+.header-stats {
+    display: flex;
+    gap: 30px;
+}
+
+.header-stat {
+    text-align: center;
+}
+
+.header-stat .number {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--moss);
+    font-family: 'Merriweather', serif;
+}
+
+.header-stat .label {
+    font-size: 0.7rem;
+    color: var(--pecan);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Loan Calculator Section */
+.calculator-section {
+    padding: 50px 0;
+    background: white;
+}
+
+.calculator-container {
+    background: var(--cream);
+    border-radius: 30px;
+    padding: 40px;
+    border: 1px solid var(--gray-light);
+    box-shadow: 0 10px 30px rgba(58, 44, 27, 0.05);
+}
+
+.calculator-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.calculator-title h2 {
+    font-size: 2rem;
+    color: var(--pine);
+    margin-bottom: 10px;
+    font-family: 'Merriweather', serif;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.calculator-title h2::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 2px;
+    background: var(--honey);
+}
+
+.calculator-title p {
+    color: var(--pecan);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.calculator-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.calculator-form {
+    background: white;
+    border-radius: 24px;
+    padding: 30px;
+    border: 1px solid var(--gray-light);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--walnut);
+    font-size: 0.9rem;
+}
+
+.input-wrapper {
+    position: relative;
+}
+
+.input-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--pecan);
+    font-size: 0.9rem;
+}
+
+.input-wrapper input,
+.input-wrapper select {
+    width: 100%;
+    padding: 12px 15px 12px 45px;
+    border: 2px solid var(--gray-light);
+    border-radius: 16px;
+    font-size: 0.95rem;
+    color: var(--walnut);
+    background: white;
+    transition: 0.2s;
+    font-family: 'Outfit', sans-serif;
+}
+
+.input-wrapper input:focus,
+.input-wrapper select:focus {
+    outline: none;
+    border-color: var(--honey);
+}
+
+.btn-calculate {
+    width: 100%;
+    background: var(--moss);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 60px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.2s;
+    border: 2px solid var(--moss);
+    margin-top: 10px;
+    font-family: 'Outfit', sans-serif;
+}
+
+.btn-calculate:hover {
+    background: transparent;
+    color: var(--moss);
+}
+
+.btn-calculate i {
+    margin-right: 8px;
+}
+
+.calculator-result {
+    background: white;
+    border-radius: 24px;
+    padding: 30px;
+    border: 1px solid var(--gray-light);
+    text-align: center;
+}
+
+.result-header {
+    font-size: 1.1rem;
+    color: var(--pecan);
+    margin-bottom: 10px;
+}
+
+.result-emi {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--moss);
+    margin-bottom: 5px;
+    font-family: 'Merriweather', serif;
+}
+
+.result-emi span {
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--pecan);
+}
+
+.result-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 25px 0;
+    padding: 20px 0;
+    border-top: 1px solid var(--gray-light);
+    border-bottom: 1px solid var(--gray-light);
+}
+
+.detail-item {
+    text-align: center;
+}
+
+.detail-label {
+    font-size: 0.8rem;
+    color: var(--pecan);
+    margin-bottom: 5px;
+}
+
+.detail-value {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--walnut);
+}
+
+.apply-btn {
+    background: var(--honey);
+    color: var(--pine);
+    border: none;
+    padding: 14px 30px;
+    border-radius: 60px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.2s;
+    border: 2px solid var(--honey);
+    width: 100%;
+    font-family: 'Outfit', sans-serif;
+}
+
+.apply-btn:hover {
+    background: transparent;
+    color: var(--honey);
+}
+
+.apply-btn i {
+    margin-right: 8px;
+}
+
+/* Services Grid */
+.services-section {
+    padding: 50px 0;
+    background: var(--offwhite);
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-header h2 {
+    font-size: 2rem;
+    color: var(--pine);
+    margin-bottom: 10px;
+    font-family: 'Merriweather', serif;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.section-header h2::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 2px;
+    background: var(--honey);
+}
+
+.section-header p {
+    color: var(--pecan);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    border-radius: 24px;
+    padding: 30px;
+    border: 1px solid var(--gray-light);
+    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--honey);
+    box-shadow: 0 15px 30px rgba(229, 166, 54, 0.1);
+}
+
+.service-icon {
+    width: 70px;
+    height: 70px;
+    background: var(--seafoam);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.service-icon i {
+    font-size: 2rem;
+    color: var(--moss);
+}
+
+.service-card h3 {
+    font-size: 1.3rem;
+    color: var(--pine);
+    margin-bottom: 10px;
+    font-family: 'Merriweather', serif;
+}
+
+.service-card p {
+    color: var(--pecan);
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.service-features {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.service-features li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    color: var(--walnut);
+}
+
+.service-features li i {
+    color: var(--honey);
+    font-size: 0.8rem;
+}
+
+.service-link {
+    color: var(--moss);
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: 0.2s;
+}
+
+.service-link:hover {
+    color: var(--honey);
+}
+
+.service-link:hover i {
+    transform: translateX(5px);
+}
+
+/* Interest Rates Section */
+.rates-section {
+    padding: 50px 0;
+    background: var(--offwhite);
+}
+
+.rates-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.rate-card {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    border: 1px solid var(--gray-light);
+    transition: 0.3s;
+}
+
+.rate-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--honey);
+}
+
+.rate-icon {
+    width: 60px;
+    height: 60px;
+    background: var(--seafoam);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+}
+
+.rate-icon i {
+    font-size: 1.8rem;
+    color: var(--moss);
+}
+
+.rate-card h4 {
+    font-size: 1.1rem;
+    color: var(--pine);
+    margin-bottom: 8px;
+}
+
+.rate-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--honey);
+    margin-bottom: 5px;
+    font-family: 'Merriweather', serif;
+}
+
+.rate-label {
+    font-size: 0.8rem;
+    color: var(--pecan);
+}
+
+/* Scheme Finder */
+.scheme-section {
+    padding: 50px 0;
+    background: white;
+}
+
+.scheme-container {
+    background: linear-gradient(145deg, var(--moss), var(--pine));
+    border-radius: 30px;
+    padding: 50px;
+    color: white;
+}
+
+.scheme-content {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.scheme-content h2 {
+    font-size: 2rem;
+    color: white;
+    margin-bottom: 15px;
+    font-family: 'Merriweather', serif;
+}
+
+.scheme-content p {
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 30px;
+    font-size: 1rem;
+}
+
+.scheme-form {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.scheme-input {
+    flex: 1;
+    min-width: 200px;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 60px;
+    font-size: 0.95rem;
+    color: var(--walnut);
+    font-family: 'Outfit', sans-serif;
+}
+
+.scheme-input:focus {
+    outline: 2px solid var(--honey);
+}
+
+.scheme-btn {
+    background: var(--honey);
+    color: var(--pine);
+    border: none;
+    padding: 14px 30px;
+    border-radius: 60px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: 0.2s;
+    border: 2px solid var(--honey);
+    font-family: 'Outfit', sans-serif;
+}
+
+.scheme-btn:hover {
+    background: transparent;
+    color: white;
+    border-color: white;
+}
+
+.scheme-btn i {
+    margin-right: 8px;
+}
+
+/* Process Steps */
+.process-section {
+    padding: 50px 0;
+    background: white;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.process-step {
+    text-align: center;
+    position: relative;
+}
+
+.step-number {
+    width: 50px;
+    height: 50px;
+    background: var(--honey);
+    color: var(--pine);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 auto 20px;
+    font-family: 'Merriweather', serif;
+}
+
+.process-step h4 {
+    font-size: 1.1rem;
+    color: var(--pine);
+    margin-bottom: 8px;
+    font-family: 'Merriweather', serif;
+}
+
+.process-step p {
+    color: var(--pecan);
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+/* Impact Stats */
+.impact-section {
+    padding: 50px 0;
+    background: linear-gradient(145deg, var(--wheat), var(--cream));
+}
+
+.impact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    text-align: center;
+}
+
+.impact-item {
+    background: white;
+    border-radius: 30px;
+    padding: 30px 20px;
+    border: 1px solid var(--gray-light);
+    transition: 0.3s;
+}
+
+.impact-item:hover {
+    transform: translateY(-8px);
+    border-color: var(--honey);
+    box-shadow: 0 15px 30px rgba(229, 166, 54, 0.1);
+}
+
+.impact-number {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--moss);
+    margin-bottom: 8px;
+    font-family: 'Merriweather', serif;
+}
+
+.impact-label {
+    font-size: 1rem;
+    color: var(--pecan);
+    margin-bottom: 10px;
+}
+
+.impact-desc {
+    font-size: 0.8rem;
+    color: var(--gray);
+}
+
+/* FAQ Section - Expandable */
+.faq-section {
+    padding: 50px 0;
+    background: white;
+}
+
+.faq-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background: var(--cream);
+    border-radius: 20px;
+    border: 1px solid var(--gray-light);
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.faq-item.active {
+    border-color: var(--honey);
+    box-shadow: 0 10px 25px rgba(229, 166, 54, 0.1);
+}
+
+.faq-question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 25px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.faq-question:hover {
+    background: rgba(229, 166, 54, 0.05);
+}
+
+.faq-question-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+}
+
+.faq-question-left i {
+    color: var(--honey);
+    font-size: 1.2rem;
+}
+
+.faq-question-left h4 {
+    font-size: 1rem;
+    color: var(--pine);
+    margin: 0;
+    font-weight: 600;
+}
+
+.faq-icon {
+    color: var(--honey);
+    font-size: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.faq-answer {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 0 25px 20px 25px;
+    border-top: 1px solid var(--gray-light);
+    background: var(--cream);
+}
+
+.faq-answer i {
+    color: var(--honey);
+    font-size: 0.9rem;
+    margin-top: 2px;
+}
+
+.faq-answer p {
+    color: var(--pecan);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin: 0;
+    flex: 1;
+}
+
+/* CTA Section */
+.cta-section {
+    padding: 60px 0;
+    background: linear-gradient(135deg, var(--moss), var(--pine));
+    text-align: center;
+}
+
+.cta-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.cta-content h2 {
+    font-size: 2.2rem;
+    color: var(--honey);
+    margin-bottom: 15px;
+    font-family: 'Merriweather', serif;
+}
+
+.cta-content p {
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+.cta-btn {
+    background: var(--honey);
+    color: var(--pine);
+    border: none;
+    padding: 14px 40px;
+    border-radius: 60px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.2s;
+    border: 2px solid var(--honey);
+    font-family: 'Outfit', sans-serif;
+}
+
+.cta-btn:hover {
+    background: transparent;
+    color: white;
+    border-color: white;
+}
+
+.cta-btn i {
+    margin-left: 8px;
+}
+
+/* Responsive */
+@media screen and (max-width: 1024px) {
+
+    .services-grid,
+    .rates-grid,
+    .impact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .page-header-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-stats {
+        justify-content: center;
+    }
+
+    .calculator-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .services-grid,
+    .rates-grid,
+    .impact-grid,
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .scheme-form {
+        flex-direction: column;
+    }
+
+    .scheme-input,
+    .scheme-btn {
+        width: 100%;
+    }
+
+    .result-emi {
+        font-size: 2.5rem;
+    }
+
+    .result-details {
+        grid-template-columns: 1fr;
+    }
+
+    .faq-question {
+        padding: 15px 20px;
+    }
+
+    .faq-question-left h4 {
+        font-size: 0.9rem;
+    }
+
+    .faq-answer {
+        padding: 0 20px 15px 20px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .page-header h1 {
+        font-size: 1.6rem;
+    }
+
+    .calculator-container {
+        padding: 25px 20px;
+    }
+
+    .result-emi {
+        font-size: 2.2rem;
+    }
+
+    .impact-number {
+        font-size: 2rem;
+    }
+
+    .step-number {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+
+    .faq-question-left {
+        gap: 8px;
+    }
+
+    .faq-question-left h4 {
+        font-size: 0.85rem;
+    }
+
+    .cta-content h2 {
+        font-size: 1.6rem;
+    }
+}

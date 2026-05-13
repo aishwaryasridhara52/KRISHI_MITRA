@@ -1,0 +1,566 @@
+    /* Register Page Styles */
+    .register-page {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 30px 20px;
+        position: relative;
+        background: var(--cream, #fcf9f2);
+        font-family: 'Outfit', sans-serif;
+        color: var(--walnut, #3a2c1b);
+    }
+
+    /* Background Patterns */
+    .register-page::before {
+        content: "";
+        position: fixed;
+        top: -30%;
+        right: -20%;
+        width: 700px;
+        height: 700px;
+        background: radial-gradient(circle, rgba(47, 94, 58, 0.03) 0%, transparent 65%);
+        border-radius: 50%;
+        z-index: 0;
+    }
+
+    .register-page::after {
+        content: "";
+        position: fixed;
+        bottom: -30%;
+        left: -20%;
+        width: 700px;
+        height: 700px;
+        background: radial-gradient(circle, rgba(229, 166, 54, 0.03) 0%, transparent 65%);
+        border-radius: 50%;
+        z-index: 0;
+    }
+
+    /* Main Card */
+    .register-card {
+        width: 100%;
+        max-width: 880px;
+        background: #ffffff;
+        border-radius: 40px;
+        box-shadow: 0 25px 60px rgba(58, 44, 27, 0.12);
+        display: flex;
+        flex-wrap: wrap;
+        overflow: hidden;
+        position: relative;
+        z-index: 10;
+        border: 1px solid rgba(188, 176, 155, 0.15);
+        transition: all 0.5s ease;
+    }
+
+    /* Left Brand Panel - Clean Image Only */
+    .brand-panel {
+        flex: 1 1 300px;
+        background: url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=2070&auto=format&fit=crop');
+        background-size: cover;
+        background-position: center;
+        padding: 48px 32px;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        position: relative;
+        isolation: isolate;
+    }
+
+    /* Optional: Add a very subtle dark overlay ONLY if text is hard to read */
+    .brand-panel::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.3);
+        /* Very subtle dark overlay for text readability */
+        z-index: -1;
+    }
+
+    .brand-logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 40px;
+    }
+
+    .brand-logo img {
+        width: 48px;
+        height: 48px;
+        background: white;
+        border-radius: 12px;
+        padding: 6px;
+        box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .brand-logo span {
+        font-size: 1.8rem;
+        font-weight: 800;
+        font-family: 'Merriweather', serif;
+        letter-spacing: -0.5px;
+    }
+
+    .brand-quote {
+        margin-top: auto;
+    }
+
+    .brand-quote h3 {
+        font-size: 2rem;
+        font-weight: 700;
+        font-family: 'Merriweather', serif;
+        line-height: 1.2;
+        margin-bottom: 20px;
+    }
+
+    .brand-quote p {
+        font-size: 1rem;
+        opacity: 0.9;
+        margin-bottom: 30px;
+        line-height: 1.6;
+    }
+
+    .brand-stats {
+        display: flex;
+        gap: 24px;
+    }
+
+    .stat-item .stat-num {
+        font-size: 1.6rem;
+        font-weight: 800;
+        font-family: 'Merriweather', serif;
+        color: #e5a636;
+    }
+
+    .stat-item .stat-label {
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        opacity: 0.8;
+    }
+
+    /* Right Form Panel */
+    .form-panel {
+        flex: 1.2 1 400px;
+        background: white;
+        padding: 48px 44px;
+    }
+
+    /* Step Indicator */
+    .step-indicator {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 30px;
+    }
+
+    .step-dot {
+        height: 8px;
+        width: 32px;
+        border-radius: 30px;
+        background: #f0ebe2;
+        transition: 0.2s;
+    }
+
+    .step-dot.active {
+        background: #e5a636;
+        width: 48px;
+    }
+
+    /* Typography */
+    .form-panel h2 {
+        font-size: 1.9rem;
+        font-family: 'Merriweather', serif;
+        color: #1f3b2c;
+        margin-bottom: 10px;
+    }
+
+    .form-desc {
+        color: #7a5a3a;
+        margin-bottom: 28px;
+        font-size: 0.95rem;
+    }
+
+    /* Form Elements */
+    .form-group {
+        margin-bottom: 22px;
+        position: relative;
+    }
+
+    .form-group label {
+        display: block;
+        font-weight: 600;
+        font-size: 0.85rem;
+        color: #3a2c1b;
+        margin-bottom: 6px;
+        letter-spacing: 0.3px;
+    }
+
+    .input-wrapper {
+        position: relative;
+        display: flex;
+        align-items: center;
+    }
+
+    .input-icon {
+        position: absolute;
+        left: 16px;
+        color: #7a5a3a;
+        font-size: 1rem;
+        pointer-events: none;
+        z-index: 2;
+    }
+
+    .input-wrapper input,
+    .input-wrapper select {
+        width: 100%;
+        padding: 14px 20px 14px 50px;
+        border: 2px solid #f0ebe2;
+        border-radius: 18px;
+        font-size: 0.95rem;
+        color: #3a2c1b;
+        background: white;
+        transition: all 0.2s;
+        font-family: 'Outfit', sans-serif;
+        appearance: none;
+    }
+
+    .input-wrapper select {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%237a5a3a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 18px center;
+    }
+
+    .input-wrapper input:focus,
+    .input-wrapper select:focus {
+        outline: none;
+        border-color: #e5a636;
+        box-shadow: 0 0 0 4px rgba(229, 166, 54, 0.1);
+    }
+
+    .input-wrapper input.error,
+    .input-wrapper select.error {
+        border-color: #b84a4a;
+    }
+
+    .error-text {
+        color: #b84a4a;
+        font-size: 0.75rem;
+        margin-top: 4px;
+        display: block;
+    }
+
+    /* Password Toggle */
+    .password-toggle {
+        position: absolute;
+        right: 16px;
+        background: none;
+        border: none;
+        color: #7a5a3a;
+        cursor: pointer;
+        font-size: 1.1rem;
+        transition: color 0.2s;
+    }
+
+    .password-toggle:hover {
+        color: #e5a636;
+    }
+
+    /* Strength Meter */
+    .strength-meter {
+        margin-top: 8px;
+    }
+
+    .meter-bar {
+        height: 4px;
+        background: #f0ebe2;
+        border-radius: 6px;
+        overflow: hidden;
+    }
+
+    .meter-fill {
+        height: 100%;
+        width: 0%;
+        background: #b84a4a;
+        transition: width 0.3s, background 0.2s;
+    }
+
+    .strength-label {
+        font-size: 0.75rem;
+        color: #7a5a3a;
+        margin-top: 4px;
+        display: block;
+    }
+
+    /* Terms Checkbox */
+    .terms-group {
+        margin: 22px 0 20px;
+    }
+
+    .terms-checkbox {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .terms-checkbox input {
+        width: 18px;
+        height: 18px;
+        accent-color: #2f5e3a;
+        margin-top: 3px;
+    }
+
+    .terms-checkbox label {
+        font-size: 0.85rem;
+        color: #7a5a3a;
+    }
+
+    .terms-checkbox a {
+        color: #2f5e3a;
+        font-weight: 600;
+        text-decoration: none;
+    }
+
+    .terms-checkbox a:hover {
+        color: #e5a636;
+    }
+
+    /* Buttons */
+    .form-navigation {
+        display: flex;
+        gap: 16px;
+        margin: 30px 0 20px;
+    }
+
+    .btn {
+        flex: 1;
+        padding: 14px 20px;
+        border-radius: 40px;
+        font-weight: 700;
+        font-size: 0.95rem;
+        border: 2px solid transparent;
+        background: transparent;
+        cursor: pointer;
+        transition: all 0.25s;
+        font-family: 'Outfit', sans-serif;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .btn-primary {
+        background: #2f5e3a;
+        color: white;
+        border-color: #2f5e3a;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+        background: #1f3b2c;
+        border-color: #1f3b2c;
+        transform: translateY(-2px);
+        box-shadow: 0 12px 20px rgba(47, 94, 58, 0.2);
+    }
+
+    .btn-outline {
+        background: transparent;
+        border-color: #7a5a3a;
+        color: #7a5a3a;
+    }
+
+    .btn-outline:hover {
+        background: #7a5a3a;
+        color: white;
+        transform: translateY(-2px);
+    }
+
+    /* Loading State */
+    .btn.loading {
+        color: transparent;
+        pointer-events: none;
+        position: relative;
+    }
+
+    .btn.loading::after {
+        content: "";
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        border: 2px solid white;
+        border-top-color: transparent;
+        border-radius: 50%;
+        animation: spin 0.7s linear infinite;
+    }
+
+    @keyframes spin {
+        to {
+            transform: translate(-50%, -50%) rotate(360deg);
+        }
+    }
+
+    .btn:disabled {
+        opacity: 0.7;
+        cursor: not-allowed;
+    }
+
+    /* Form Steps */
+    .form-step {
+        display: none;
+    }
+
+    .form-step.active-step {
+        display: block;
+    }
+
+    /* Alert Messages */
+    .alert-message {
+        padding: 14px 18px;
+        border-radius: 16px;
+        margin-bottom: 22px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 0.9rem;
+        border-left: 4px solid;
+        display: none;
+    }
+
+    .alert-message.show {
+        display: flex;
+    }
+
+    .alert-error {
+        background: #fee9e9;
+        color: #b84a4a;
+        border-left-color: #b84a4a;
+    }
+
+    .alert-success {
+        background: #e1f0e1;
+        color: #2f5e3a;
+        border-left-color: #2f5e3a;
+    }
+
+    /* Divider & Social Login */
+    .divider {
+        position: relative;
+        text-align: center;
+        margin: 28px 0 24px;
+    }
+
+    .divider::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 0;
+        right: 0;
+        height: 1px;
+        background: #f0ebe2;
+        z-index: 1;
+    }
+
+    .divider span {
+        background: white;
+        padding: 0 16px;
+        color: #7a5a3a;
+        font-size: 0.85rem;
+        position: relative;
+        z-index: 2;
+    }
+
+    .social-row {
+        display: flex;
+        gap: 16px;
+        justify-content: center;
+    }
+
+    .social-btn {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 12px;
+        border: 2px solid #f0ebe2;
+        border-radius: 30px;
+        background: white;
+        color: #3a2c1b;
+        font-weight: 500;
+        transition: 0.2s;
+        cursor: pointer;
+    }
+
+    .social-btn:hover {
+        border-color: #e5a636;
+        background: #fcf9f2;
+        transform: translateY(-2px);
+    }
+
+    .social-btn.google i {
+        color: #DB4437;
+    }
+
+    .social-btn.facebook i {
+        color: #4267B2;
+    }
+
+    /* Login Link */
+    .login-link {
+        text-align: center;
+        margin-top: 22px;
+        color: #7a5a3a;
+    }
+
+    .login-link a {
+        color: #2f5e3a;
+        font-weight: 700;
+        text-decoration: none;
+    }
+
+    .login-link a:hover {
+        color: #e5a636;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 700px) {
+        .register-card {
+            flex-direction: column;
+            border-radius: 32px;
+        }
+
+        .brand-panel {
+            padding: 32px;
+        }
+
+        .form-panel {
+            padding: 36px 28px;
+        }
+
+        .brand-quote h3 {
+            font-size: 1.8rem;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .form-panel {
+            padding: 28px 18px;
+        }
+
+        .form-panel h2 {
+            font-size: 1.6rem;
+        }
+
+        .social-row {
+            flex-direction: column;
+        }
+
+        .form-navigation {
+            flex-wrap: wrap;
+        }
+
+        .brand-stats {
+            flex-direction: column;
+            gap: 15px;
+        }
+    }
